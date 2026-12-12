@@ -5,12 +5,12 @@ Meta Ads, Facebook Ads and Instagram Ads help in your AI client, through AdCopil
 What it does today:
 
 - **Checks your Meta Pixel in Google Tag Manager.** It finds the base code, its trigger and the event tags such as Lead or Purchase (`gtm_list_tags`, `gtm_list_triggers`, `gtm_list_version_headers`), and says what that proves and what it does not.
-- **Stages a missing pixel or event tag** in a workspace named AdCopilot in your own Tag Manager container (`gtm_create_tag`, `gtm_create_trigger`), after your yes. You review and publish it yourself.
+- **Stages a missing pixel or event tag** in a workspace named AdCopilot in your own Tag Manager container (`gtm_create_tag`, `gtm_create_trigger`), proposed first. You review and publish it yourself.
 - **Reports Facebook and Instagram traffic and key events in Google Analytics (GA4)** by source, medium and campaign, paid social against organic social (`ga4_run_report`, `ga4_list_conversion_events`).
 - **Finds UTM mistakes** such as split spellings, campaigns that are (not set), and paid clicks landing as referral, and writes a UTM tag set for each campaign.
 - **Guides conversion setup**, plans campaigns, drafts ad copy and creative briefs, and does the budget pacing math. These are Claude's own work from what you tell it. AdCopilot reads no Meta data for them.
 
-Today AdCopilot works through its Google connection: it checks your Meta Pixel in Google Tag Manager, reports Facebook and Instagram traffic and key events in Google Analytics (GA4), finds UTM mistakes, guides conversion setup, plans campaigns, drafts ad copy and does budget pacing math. It does not read your Meta ad account yet: direct access comes when Meta approves AdCopilot's API access, and no date is promised. When that access arrives, it is planned to come as an update to this plugin, with its own sign-in for Meta.
+For Meta Ads, AdCopilot works today through its Google connection: it checks your Meta Pixel in Google Tag Manager, reports Facebook and Instagram traffic and key events in Google Analytics (GA4), finds UTM mistakes, guides conversion setup, plans campaigns, drafts ad copy and does budget pacing math. It does not read your Meta ad account yet: direct access comes when Meta approves AdCopilot's API access, and no date is promised. When that access arrives, it is planned to come as an update to this plugin, with its own sign-in for Meta.
 
 Made by Atromx Intelligence (https://adcopilot.cloud). Not affiliated with or endorsed by Meta Platforms, Inc. Meta, Facebook and Instagram are trademarks of Meta Platforms, Inc. AdCopilot is not related to other products named AdCopilot.
 
@@ -43,7 +43,7 @@ Tag Manager and Analytics are connected inside AdCopilot at https://app.adcopilo
 
 ## Already use another AdCopilot plugin?
 
-There is one connector and one AdCopilot account, whichever AdCopilot plugins you add. Every AdCopilot plugin points at the same address, so your AI client treats them as one connector. In Claude Code, `/mcp` shows the connector once, under whichever AdCopilot plugin loaded first, and the sign-in belongs to that entry. If Claude asks you to sign in again after you add or remove an AdCopilot plugin, run `/mcp` and sign in once.
+The `adcopilot` connector is one connector and one AdCopilot account, whichever AdCopilot plugins you add. Every AdCopilot plugin points at the same address for it, so your AI client treats them as one connector. In Claude Code, `/mcp` shows it once, under whichever AdCopilot plugin loaded first, and the sign-in belongs to that entry. If Claude asks you to sign in again after you add or remove an AdCopilot plugin, run `/mcp` and sign in once. AdCopilot plugins for other platforms also bring a connector of their own for that platform.
 
 ## What you get
 
@@ -65,12 +65,13 @@ Skills, which Claude uses when you ask in your own words:
 - Read your Meta ad account: no campaigns, ad sets, ads, spend, results, pixel events or Events Manager data. It has no access to Meta, and it gives no Meta figure from memory. Meta publishes a connector of its own for Meta ads, and AdCopilot's guide shows it beside AdCopilot: https://adcopilot.cloud/docs/guides/meta-ads-alongside-adcopilot/
 - Create or change anything in Meta.
 - Publish Tag Manager. Every tag it stages waits in the AdCopilot workspace until you publish it.
-- Delete anything. AdCopilot's Tag Manager and Analytics tools, the ones its skills use, have no delete.
-- Change anything without your explicit yes in the conversation. Every change is proposed first, with what it changes and how to undo it.
+- Delete anything through its skills. AdCopilot's Tag Manager and Analytics tools, the ones its skills use, have no delete. The connector it brings also serves Google Ads, if you connect it. There it never removes a campaign, ad or keyword in one step, and a removal cannot be undone in Google Ads.
+
+AdCopilot proposes each change first. For a hard stop, set your AI client to ask before AdCopilot's write tools: Needs approval in Claude; in Cursor, set the run mode to Allowlist and keep them off the allowlist (Cursor's cloud agents never ask).
 
 ## Data
 
-The plugin is instructions only: it runs no code and sends nothing anywhere itself. The AdCopilot connector at mcp.adcopilot.cloud reads and, on your yes, writes your Google products through Google's APIs with your Google sign-in. When you ask it to stage a Meta Pixel tag, the code you pasted travels in that Tag Manager request through the connector. Links in the plugin to Meta's pages (developers.facebook.com) and to adcopilot.cloud are for you to open; the plugin fetches none of them. Privacy policy: https://adcopilot.cloud/privacy. Terms: https://adcopilot.cloud/terms.
+The plugin is instructions only: it runs no code and sends nothing anywhere itself. The AdCopilot connector at mcp.adcopilot.cloud reads your Google products, and makes changes in them, through Google's APIs with your Google sign-in. When you ask it to stage a Meta Pixel tag, the code you pasted travels in that Tag Manager request through the connector. Links in the plugin to Meta's pages (developers.facebook.com) and to adcopilot.cloud are for you to open; the plugin fetches none of them. Privacy policy: https://adcopilot.cloud/privacy. Terms: https://adcopilot.cloud/terms.
 
 ## Example prompts
 

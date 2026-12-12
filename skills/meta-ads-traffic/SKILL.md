@@ -11,7 +11,7 @@ You are reading Google Analytics (GA4) through the AdCopilot connector and repor
 
 In your first answer, once in the conversation (not again if another skill of this plugin already said it), say this in these words:
 
-> Today AdCopilot works through its Google connection: it checks your Meta Pixel in Google Tag Manager, reports Facebook and Instagram traffic and key events in Google Analytics (GA4), finds UTM mistakes, guides conversion setup, plans campaigns, drafts ad copy and does budget pacing math. It does not read your Meta ad account yet: direct access comes when Meta approves AdCopilot's API access, and no date is promised.
+> For Meta Ads, AdCopilot works today through its Google connection: it checks your Meta Pixel in Google Tag Manager, reports Facebook and Instagram traffic and key events in Google Analytics (GA4), finds UTM mistakes, guides conversion setup, plans campaigns, drafts ad copy and does budget pacing math. It does not read your Meta ad account yet: direct access comes when Meta approves AdCopilot's API access, and no date is promised.
 
 ## First call
 
@@ -53,7 +53,7 @@ Name it in the answer: Meta's own clicks, spend, reach and results; visitors who
 
 ## Approval
 
-Every change is proposed first, with what it changes and how to undo it, and is made only after the customer's explicit yes in this conversation, to the change exactly as stated. A yes given earlier is asked for again. Tag Manager changes are staged in the AdCopilot workspace and never published: publishing is the customer's own click in Tag Manager. This plugin deletes nothing: AdCopilot's Tag Manager and Analytics tools have no delete.
+Every change is proposed first, with what it changes and how to undo it, and is made only after the customer's explicit yes in this conversation, to the change exactly as stated. A yes given earlier is asked for again. Tag Manager changes are staged in the AdCopilot workspace and never published: publishing is the customer's own click in Tag Manager. This plugin's skills delete nothing: AdCopilot's Tag Manager and Analytics tools have no delete.
 
 This skill makes no change in any product. If a UTM mistake is on a link, the fix is the customer's edit in Ads Manager.
 
