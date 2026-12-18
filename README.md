@@ -62,7 +62,7 @@ Skills, which Claude uses when you ask in your own words:
 
 ## What it will not do
 
-- Read your Meta ad account: no campaigns, ad sets, ads, spend, results, pixel events or Events Manager data. It has no access to Meta, and it gives no Meta figure from memory. Meta publishes a connector of its own for Meta ads, and AdCopilot's guide shows it beside AdCopilot: https://adcopilot.cloud/docs/guides/meta-ads-alongside-adcopilot/
+- Read your Meta ad account: no campaigns, ad sets, ads, spend, results, pixel events or Events Manager data. It has no access to Meta, and it gives no Meta figure from memory. Meta's own figures are in Meta's Ads Manager and Events Manager.
 - Create or change anything in Meta.
 - Publish Tag Manager. Every tag it stages waits in the AdCopilot workspace until you publish it.
 - Delete anything through its skills. AdCopilot's Tag Manager and Analytics tools, the ones its skills use, have no delete. The connector it brings also serves Google Ads, if you connect it. There it never removes a campaign, ad or keyword in one step, and a removal cannot be undone in Google Ads.

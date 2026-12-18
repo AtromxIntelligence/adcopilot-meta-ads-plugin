@@ -61,4 +61,4 @@ This skill makes no change in any product. If a UTM mistake is on a link, the fi
 
 Answer what they asked first, whole. Then offer at most one next step, in a sentence, and only if it follows from what you found: the `meta-ads-tracking` skill, if the key events look wrong or missing, or a campaign plan for the traffic they want.
 
-For Meta's own numbers, AdCopilot's guide shows Meta's connector beside AdCopilot: https://adcopilot.cloud/docs/guides/meta-ads-alongside-adcopilot/. Give that link when they ask for a Meta figure, and never answer one from memory.
+Meta's own numbers are in Meta's Ads Manager: say so when they ask for a Meta figure, and never answer one from memory.

@@ -75,7 +75,7 @@ Stage nothing until the customer asks, and only the piece that is missing.
 
 ## Meta's own numbers
 
-AdCopilot cannot give Meta's own figures: spend, results, reach, or pixel health inside Meta. Meta publishes a connector of its own for Meta ads, and AdCopilot's guide shows how it sits beside AdCopilot: https://adcopilot.cloud/docs/guides/meta-ads-alongside-adcopilot/. Give that link when they ask for a Meta number, and never answer one from memory.
+AdCopilot cannot give Meta's own figures: spend, results, reach, or pixel health inside Meta. Those are in Meta's Ads Manager and Events Manager: say so when they ask for a Meta number, and never answer one from memory.
 
 ## Approval
 

@@ -51,7 +51,7 @@ For each ad, write three variants each of Primary text, Headline and Description
 
 ## What this cannot do
 
-Name it in the answer: it creates nothing in Meta, it cannot see how an audience or an ad performs, and it cannot tell the customer what Meta will approve or spend. For Meta's own numbers, AdCopilot's guide shows Meta's connector beside AdCopilot: https://adcopilot.cloud/docs/guides/meta-ads-alongside-adcopilot/. Give that link when they ask for a Meta figure, and never answer one from memory.
+Name it in the answer: it creates nothing in Meta, it cannot see how an audience or an ad performs, and it cannot tell the customer what Meta will approve or spend. Meta's own numbers are in Meta's Ads Manager: say so when they ask for a Meta figure, and never answer one from memory.
 
 ## Approval
 
