@@ -89,6 +89,8 @@ To report a security problem, write to support@adcopilot.cloud.
 
 ## Version
 
+**0.1.2 (2026-12-18)** Changes nothing you use. The skills open by saying what AdCopilot does for Meta Ads today, through its Google connection. The listing says that AdCopilot proposes each change first, in place of the older approval wording. The skills and this README say that Meta's own figures are in Meta's Ads Manager and Events Manager, and name no connector but `adcopilot`.
+
 **0.1.1 (2026-11-05)** Changes nothing you use. The plugin folder now holds only the files Claude loads.
 
 **0.1.0 (2026-10-23, written against AdCopilot v2.44.0, live since 2026-10-22)** First release. Meta Pixel check and staged tags in Google Tag Manager, Facebook and Instagram traffic and key events in Google Analytics, UTM checks, conversion setup guidance, campaign plans, ad copy drafts and budget pacing math. Reading the Meta ad account is not included and has no date.
