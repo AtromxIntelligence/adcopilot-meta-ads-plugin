@@ -43,7 +43,7 @@ Tag Manager and Analytics are connected inside AdCopilot at https://app.adcopilo
 
 ## Already use another AdCopilot plugin?
 
-The `adcopilot` connector is one connector and one AdCopilot account, whichever AdCopilot plugins you add. Every AdCopilot plugin points at the same address for it, so your AI client treats them as one connector. In Claude Code, `/mcp` shows it once, under whichever AdCopilot plugin loaded first, and the sign-in belongs to that entry. If Claude asks you to sign in again after you add or remove an AdCopilot plugin, run `/mcp` and sign in once. AdCopilot plugins for other platforms also bring a connector of their own for that platform.
+The `adcopilot` connector is one connector and one AdCopilot account, whichever AdCopilot plugins you add. Every AdCopilot plugin points at the same address for it, so your AI client treats them as one connector. In Claude Code, `/mcp` shows it once, under whichever AdCopilot plugin loaded first, and the sign-in belongs to that entry. If Claude asks you to sign in again after you add or remove an AdCopilot plugin, run `/mcp` and sign in once.
 
 ## What you get
 
